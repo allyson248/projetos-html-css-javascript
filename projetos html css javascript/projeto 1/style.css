@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: pink;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1rem;
+    font-family: sans-serif;
+}
+
+.container{
+    background-color: white;
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px black;
+    width: 100%;
+    max-width: 600px;
+    overflow: hidden;
+    position: relative;
+}
+
+.screen{
+    display: none;
+    padding: 2rem;
+    text-align: center;
+}
+
+.screen.active{
+    display: block;
+}
+
+#start-screen h1{
+color: cadetblue;
+margin-bottom: 20px;
+font-size: 2.5rem;
+}
+
+.quiz-header{
+    margin-bottom: 2rem;
+}
+
+#question-text{
+    color: darkslategray;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    line-height: 1.4;
+}
+
+.quiz-info{
+    display: flex;
+    justify-content: space-between;
+    color: darkslategray;
+    margin-bottom: 10px;
+}
+
+.answers-container{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.answers-btn{
+    background-color: pink;
+    color: darkslategray;
+    border: 2px solid papayawhip;
+    border-radius: 10px;
+    padding: 1rem;
+    cursor: pointer;
+    text-align: left;
+}
+
+.answers-btn:hover{
+    background-color: antiquewhite;
+    border-color: blanchedalmond;
+}
+
+.answers-btn.correct{
+    background-color: bisque;
+    border-color: lightpink;
+    color: red;
+}
+
+.progress-bar{
+    height: 10px;
+    background-color: antiquewhite;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.progress{
+    height: 100%;
+    background-color: forestgreen;
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+#result-screen h1{
+    color: orangered;
+    margin-bottom: 30px;
+}
+
+.result-info{
+    background-color: wheat;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.result-info p {
+    font-size: 1.2rem;
+    color: darkslategray;
+    margin-bottom: 1rem;
+}
+
+#result-message{
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: chocolate;
+}
+
+button{
+    background-color: chocolate;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: chocolate;
+}
+
+@media (max-width:500px){
+    .screen{
+        padding: 1rem;
+    }
+    #start-screen h1{
+        padding: 2rem   ;
+    }
+    #question-text{
+        font-size: 1.3rem;
+    }
+    .answers-btn{
+        padding: 12px;
+    }
+    button{
+        padding: 12px 25px;
+        font-size: 1rem;
+    }
+}
